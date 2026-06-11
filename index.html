@@ -1,0 +1,2202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Body Never Lies</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 50px;
+            min-height: 800px;
+            page-break-after: always;
+        }
+
+        /* Cover Page */
+        .cover {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            padding: 60px 40px;
+        }
+
+        .cover-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .cover .title {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .cover .main {
+            font-size: 48px;
+            color: #c41e3a;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        .cover .subtitle {
+            font-size: 22px;
+            color: #333;
+            font-weight: normal;
+            margin-bottom: 40px;
+            line-height: 1.4;
+        }
+
+        .cover .author {
+            font-size: 20px;
+            color: #666;
+            padding-top: 30px;
+            border-top: 2px solid #c41e3a;
+            font-style: italic;
+        }
+
+        /* Chapter Page */
+        .chapter-title {
+            font-size: 28px;
+            color: #c41e3a;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .chapter-subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+            font-style: italic;
+            border-bottom: 2px solid #c41e3a;
+            padding-bottom: 20px;
+        }
+
+        .content-text {
+            color: #333;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .content-text p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .section-title {
+            font-size: 18px;
+            color: #1a1a1a;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .list-item {
+            margin-left: 30px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .bullet {
+            color: #c41e3a;
+            font-weight: bold;
+        }
+
+        .checkbox {
+            margin-right: 10px;
+            color: #c41e3a;
+        }
+
+        .warning {
+            color: #c41e3a;
+            font-weight: bold;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        ul li, ol li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .key-takeaway {
+            background: #f9f3f0;
+            border-left: 4px solid #c41e3a;
+            padding: 20px;
+            margin-top: 30px;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 14px;
+        }
+
+        table th,
+        table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th {
+            background: #f9f3f0;
+            color: #1a1a1a;
+            font-weight: bold;
+        }
+
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page {
+                padding: 30px 25px;
+            }
+
+            .cover {
+                padding: 40px 20px;
+            }
+
+            .cover .main {
+                font-size: 36px;
+            }
+
+            .cover .subtitle {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="page cover">
+        <img src="images/1.png" alt="The Body Never Lies" class="cover-image">
+        
+        <div class="title">
+            <div class="main">The Body Never Lies</div>
+            <div class="subtitle">23 Silent Symptoms That Show Up Years Before Disease</div>
+        </div>
+
+        <div class="author">by Paul Procenko</div>
+    </div>
+
+    <!-- SECTION 1: Digestive Warning Signs -->
+    <div class="page" style="background: #f0f0f0; padding: 60px 40px; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 42px; color: #c41e3a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">🔴 SECTION 1</h1>
+            <h2 style="font-size: 32px; color: #1a1a1a; margin-bottom: 15px;">Digestive Warning Signs</h2>
+            <p style="font-size: 18px; color: #666; font-style: italic;">(5 Symptoms)</p>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #1 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #1: Bloating After Meals</div>
+        <div class="chapter-subtitle">When "feeling full" isn't just about food</div>
+
+        <div class="content-text">
+            <p>Everyone experiences occasional bloating.</p>
+
+            <p>A large meal, certain foods, eating too quickly, or even stress can sometimes leave your stomach feeling uncomfortable.</p>
+
+            <p>But if bloating happens almost every day — especially after normal-sized meals — it may be worth paying closer attention.</p>
+
+            <p>Many people dismiss bloating as a normal part of life.</p>
+
+            <p>They unbutton their jeans, avoid certain clothes, or simply accept feeling uncomfortable after eating.</p>
+
+            <p>But persistent bloating isn't something you should automatically ignore.</p>
+
+            <div class="section-title">What Does Bloating Feel Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> A swollen or tight feeling in your abdomen</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased gas after meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling overly full after eating a small amount of food</div>
+            <div class="list-item"><span class="bullet">✓</span> Pressure or discomfort in your stomach</div>
+            <div class="list-item"><span class="bullet">✓</span> A noticeable difference in how your clothes fit by the end of the day</div>
+
+            <div class="section-title">Common Causes of Frequent Bloating</div>
+
+            <p>Bloating can happen for many reasons, including:</p>
+
+            <ul>
+                <li>Food intolerances or sensitivities</li>
+                <li>Eating too quickly</li>
+                <li>High intake of processed foods</li>
+                <li>Digestive issues</li>
+                <li>Hormonal fluctuations</li>
+                <li>Stress and anxiety</li>
+                <li>Changes in gut bacteria</li>
+            </ul>
+
+            <p>The important thing to remember is that bloating itself is not a diagnosis.</p>
+
+            <p>It's a symptom.</p>
+
+            <p>And symptoms are your body's way of asking for attention.</p>
+
+            <div class="section-title">When Should You Pay Closer Attention?</div>
+
+            <p>Consider discussing persistent bloating with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It happens several times per week</div>
+            <div class="list-item"><span class="warning">⚠️</span> It has become noticeably worse over time</div>
+            <div class="list-item"><span class="warning">⚠️</span> It's affecting your daily comfort or quality of life</div>
+            <div class="list-item"><span class="warning">⚠️</span> It's accompanied by other symptoms such as fatigue, unexplained weight changes, or changes in bowel habits</div>
+
+            <div class="section-title">Questions to Ask Yourself</div>
+
+            <div class="list-item"><span class="checkbox">□</span> How often do I feel bloated?</div>
+            <div class="list-item"><span class="checkbox">□</span> Does it happen after specific foods?</div>
+            <div class="list-item"><span class="checkbox">□</span> Is it worse at certain times of the day?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has it become more frequent over the past year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing other symptoms at the same time?</div>
+
+            <div class="section-title">Action Step</div>
+
+            <p>For the next 7 days, keep a simple symptom journal.</p>
+
+            <p>Write down:</p>
+
+            <ul>
+                <li>What you eat</li>
+                <li>When bloating occurs</li>
+                <li>How severe it feels</li>
+                <li>Any other symptoms you notice</li>
+            </ul>
+
+            <p>Patterns often become easier to spot when they're written down.</p>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional bloating is common.<br><br>
+                Persistent bloating is a signal worth paying attention to.<br><br>
+                The goal isn't to panic.<br><br>
+                The goal is to notice patterns, ask questions, and become more informed about what your body may be trying to tell you.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #2 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #2: Changes in Bowel Habits</div>
+        <div class="chapter-subtitle">Your bathroom routine can reveal more than you think</div>
+
+        <img src="images/2.png" alt="Changes in Bowel Habits" class="cover-image" style="margin: 20px 0;">
+
+        <div class="content-text">
+            <p>Most people don't pay much attention to their bowel habits—until something changes.</p>
+
+            <p>A temporary change is usually nothing to worry about.</p>
+
+            <p>Travel, stress, dietary changes, illness, or medications can all affect digestion.</p>
+
+            <p>But if your bowel habits change and stay different for weeks, your body may be trying to get your attention.</p>
+
+            <div class="section-title">What Counts as a Change?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Going to the bathroom more often than usual</div>
+            <div class="list-item"><span class="bullet">✓</span> Going less often than usual</div>
+            <div class="list-item"><span class="bullet">✓</span> Loose stools that occur regularly</div>
+            <div class="list-item"><span class="bullet">✓</span> Persistent constipation</div>
+            <div class="list-item"><span class="bullet">✓</span> Changes in stool appearance</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling like you never fully empty your bowels</div>
+
+            <div class="section-title">Common Reasons This Can Happen</div>
+
+            <p>Changes in bowel habits can be associated with:</p>
+
+            <ul>
+                <li>Changes in diet</li>
+                <li>Dehydration</li>
+                <li>Stress and anxiety</li>
+                <li>Food intolerances</li>
+                <li>Digestive conditions</li>
+                <li>Medication side effects</li>
+                <li>Changes in physical activity</li>
+            </ul>
+
+            <p>Remember: a symptom is not a diagnosis.</p>
+
+            <p>The goal is to notice patterns—not jump to conclusions.</p>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider speaking with a healthcare professional if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> The change lasts more than a few weeks</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms continue getting worse</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience unexplained weight loss</div>
+            <div class="list-item"><span class="warning">⚠️</span> You have ongoing abdominal pain</div>
+            <div class="list-item"><span class="warning">⚠️</span> You notice blood in your stool</div>
+            <div class="list-item"><span class="warning">⚠️</span> You feel unusually fatigued along with digestive symptoms</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Increase your water intake</div>
+            <div class="list-item"><span class="bullet">✓</span> Aim for a balanced diet with adequate fiber</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Track symptoms for 1–2 weeks</div>
+            <div class="list-item"><span class="bullet">✓</span> Note any foods that seem to make symptoms better or worse</div>
+            <div class="list-item"><span class="bullet">✓</span> Record how often symptoms occur</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Have my bowel habits changed recently?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has the change lasted longer than a few weeks?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I have other symptoms at the same time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Is the change affecting my daily life?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I been ignoring it and hoping it will go away?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Your digestive system often provides early clues about your overall health.<br><br>
+                A lasting change in bowel habits doesn't automatically mean something is seriously wrong—but it is worth paying attention to.<br><br>
+                The sooner you notice patterns, the easier it becomes to have informed conversations with your healthcare provider.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #3 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #3: Frequent Heartburn</div>
+        <div class="chapter-subtitle">When heartburn becomes your "normal"</div>
+
+        <div class="content-text">
+            <p>Almost everyone experiences heartburn occasionally.</p>
+
+            <p>A spicy meal, late-night snack, or large dinner can sometimes leave you with a burning sensation in your chest or throat.</p>
+
+            <p>But when heartburn happens regularly, it's worth paying attention.</p>
+
+            <p>Many people keep antacids in their purse, car, or bedside table and assume the problem is simply part of getting older.</p>
+
+            <p>It isn't always that simple.</p>
+
+            <div class="section-title">What Does Heartburn Feel Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> A burning feeling in your chest</div>
+            <div class="list-item"><span class="bullet">✓</span> A sour or bitter taste in your mouth</div>
+            <div class="list-item"><span class="bullet">✓</span> Discomfort after eating</div>
+            <div class="list-item"><span class="bullet">✓</span> Symptoms that worsen when lying down</div>
+            <div class="list-item"><span class="bullet">✓</span> Frequent need for antacids</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Heartburn may be associated with:</p>
+
+            <ul>
+                <li>Large meals</li>
+                <li>Eating too close to bedtime</li>
+                <li>Certain foods and beverages</li>
+                <li>Excess body weight</li>
+                <li>Smoking</li>
+                <li>Stress</li>
+                <li>Digestive conditions affecting the esophagus or stomach</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing heartburn with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It occurs more than twice per week</div>
+            <div class="list-item"><span class="warning">⚠️</span> You regularly depend on antacids</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms are becoming more frequent</div>
+            <div class="list-item"><span class="warning">⚠️</span> It interferes with sleep</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience difficulty swallowing</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms persist for months</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Avoid lying down for 2–3 hours after eating</div>
+            <div class="list-item"><span class="bullet">✓</span> Notice which foods seem to trigger symptoms</div>
+            <div class="list-item"><span class="bullet">✓</span> Eat smaller meals when possible</div>
+            <div class="list-item"><span class="bullet">✓</span> Maintain a healthy weight</div>
+            <div class="list-item"><span class="bullet">✓</span> Limit late-night eating</div>
+            <div class="list-item"><span class="bullet">✓</span> Keep a symptom journal</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I experience heartburn more than twice per week?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I keep antacids nearby most of the time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have symptoms become worse over the past year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Does heartburn affect my sleep?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I accepted it as "normal"?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional heartburn is common.<br><br>
+                Frequent heartburn deserves attention.<br><br>
+                The sooner you recognize patterns, the sooner you can have an informed conversation with your healthcare provider.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #4 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #4: Cravings for Sugar, Salt, or Unusual Foods</div>
+        <div class="chapter-subtitle">Your cravings may be telling you more than you realize</div>
+
+        <div class="content-text">
+            <p>Everyone has cravings from time to time.</p>
+
+            <p>A piece of chocolate after a stressful day or a salty snack while watching a movie is completely normal.</p>
+
+            <p>But when cravings become intense, frequent, or difficult to control, they may be worth paying attention to.</p>
+
+            <p>Your body often influences cravings through sleep, stress, hydration, blood sugar levels, and overall nutrition.</p>
+
+            <div class="section-title">What Do We Mean by "Strong Cravings"?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Craving sweets every afternoon</div>
+            <div class="list-item"><span class="bullet">✓</span> Constant desire for salty foods</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling unable to stop once you start eating certain foods</div>
+            <div class="list-item"><span class="bullet">✓</span> Intense cravings when you're tired or stressed</div>
+            <div class="list-item"><span class="bullet">✓</span> Thinking about specific foods throughout the day</div>
+
+            <div class="section-title">Common Reasons Cravings Happen</div>
+
+            <p>Cravings may be influenced by:</p>
+
+            <ul>
+                <li>Poor sleep</li>
+                <li>Chronic stress</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Dehydration</li>
+                <li>Restrictive dieting</li>
+                <li>Skipping meals</li>
+                <li>Nutrient deficiencies</li>
+                <li>Emotional eating habits</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider taking a closer look if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Cravings happen daily</div>
+            <div class="list-item"><span class="warning">⚠️</span> They seem to be getting stronger over time</div>
+            <div class="list-item"><span class="warning">⚠️</span> They affect your energy, mood, or weight</div>
+            <div class="list-item"><span class="warning">⚠️</span> You often feel out of control around food</div>
+            <div class="list-item"><span class="warning">⚠️</span> Cravings are accompanied by fatigue or brain fog</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Eat balanced meals that include protein and fiber</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid skipping meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize quality sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Track when cravings occur</div>
+            <div class="list-item"><span class="bullet">✓</span> Notice whether stress triggers your cravings</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I crave sweets almost every day?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do cravings become stronger when I'm stressed?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I often feel tired before cravings start?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have my cravings become more frequent over the last year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I use food to boost my energy or mood?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Cravings are not a sign of weakness.<br><br>
+                They are often influenced by what's happening inside your body and your daily routine.<br><br>
+                Understanding the pattern behind your cravings may help you better understand your overall health.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #5 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #5: Persistent Fatigue</div>
+        <div class="chapter-subtitle">When tiredness becomes a daily companion</div>
+
+        <div class="content-text">
+            <p>Everyone feels tired sometimes.</p>
+
+            <p>A late night, a busy week, or an intense workout can leave you feeling exhausted—and that's completely normal.</p>
+
+            <p>But when fatigue persists despite getting adequate sleep, it may be your body signaling that something needs attention.</p>
+
+            <p>Many people attribute constant tiredness to aging, stress, or simply "how life is."</p>
+
+            <p>While these factors can contribute, persistent fatigue often deserves a closer look.</p>
+
+            <div class="section-title">What Does Persistent Fatigue Feel Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Feeling tired even after a full night's sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty getting out of bed in the morning</div>
+            <div class="list-item"><span class="bullet">✓</span> Low energy throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Needing caffeine to get through the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty concentrating or focusing</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling physically or mentally drained</div>
+
+            <div class="section-title">Common Causes of Ongoing Fatigue</div>
+
+            <p>Fatigue may be associated with:</p>
+
+            <ul>
+                <li>Poor sleep quality or sleep disorders</li>
+                <li>Nutritional deficiencies</li>
+                <li>Chronic stress</li>
+                <li>Sedentary lifestyle</li>
+                <li>Medical conditions</li>
+                <li>Medication side effects</li>
+                <li>Overwork or burnout</li>
+                <li>Mental health concerns</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing persistent fatigue with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Fatigue lasts more than several weeks</div>
+            <div class="list-item"><span class="warning">⚠️</span> Sleep doesn't restore your energy</div>
+            <div class="list-item"><span class="warning">⚠️</span> Fatigue interferes with work, relationships, or daily activities</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience other symptoms alongside fatigue</div>
+            <div class="list-item"><span class="warning">⚠️</span> You've made lifestyle changes but still feel tired</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Prioritize 7-9 hours of quality sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Maintain a consistent sleep schedule</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Eat a balanced, nutrient-rich diet</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated</div>
+            <div class="list-item"><span class="bullet">✓</span> Track your energy levels throughout the day</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I feel tired most days despite sleeping well?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I rely on caffeine to get through the day?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has my energy declined over the past year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel exhausted even after rest?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I put off addressing this because I think it's "normal"?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional tiredness is normal.<br><br>
+                Persistent fatigue is a signal worth investigating.<br><br>
+                Understanding the root cause can help you regain your energy and improve your quality of life.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: Skin & Hair Warning Signs -->
+    <div class="page" style="background: #f0f0f0; padding: 60px 40px; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 42px; color: #c41e3a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">🔴 SECTION 2</h1>
+            <h2 style="font-size: 32px; color: #1a1a1a; margin-bottom: 15px;">Skin & Hair Warning Signs</h2>
+            <p style="font-size: 18px; color: #666; font-style: italic;">(5 Symptoms)</p>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #6 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #6: Hair Loss That's Worse Than Usual</div>
+        <div class="chapter-subtitle">When shedding becomes something more</div>
+
+        <div class="content-text">
+            <p>Finding a few hairs in your brush or shower drain is completely normal.</p>
+
+            <p>In fact, most people lose hair every day as part of the natural growth cycle.</p>
+
+            <p>But when you start noticing significantly more hair than usual, it's worth paying attention.</p>
+
+            <p>Many people first notice it when their ponytail feels thinner, they see more scalp than before, or they find hair everywhere—on pillows, clothes, and the bathroom floor.</p>
+
+            <p>Your hair can be one of the earliest visible signs that something in your body has changed.</p>
+
+            <div class="section-title">What Does Excessive Hair Loss Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> More hair in the shower drain</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased shedding while brushing</div>
+            <div class="list-item"><span class="bullet">✓</span> A thinner ponytail</div>
+            <div class="list-item"><span class="bullet">✓</span> More visible scalp</div>
+            <div class="list-item"><span class="bullet">✓</span> Hair that feels thinner overall</div>
+            <div class="list-item"><span class="bullet">✓</span> Slower hair growth than before</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Hair loss may be associated with:</p>
+
+            <ul>
+                <li>Stress</li>
+                <li>Hormonal changes</li>
+                <li>Nutritional deficiencies</li>
+                <li>Rapid weight loss</li>
+                <li>Certain medications</li>
+                <li>Poor sleep</li>
+                <li>Thyroid-related conditions</li>
+                <li>Aging and genetics</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing hair loss with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Shedding suddenly increases</div>
+            <div class="list-item"><span class="warning">⚠️</span> Hair becomes noticeably thinner</div>
+            <div class="list-item"><span class="warning">⚠️</span> Bald patches develop</div>
+            <div class="list-item"><span class="warning">⚠️</span> Eyebrows also begin thinning</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside hair loss</div>
+            <div class="list-item"><span class="warning">⚠️</span> The problem continues for several months</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Prioritize protein-rich meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid crash diets and extreme calorie restriction</div>
+            <div class="list-item"><span class="bullet">✓</span> Manage stress levels</div>
+            <div class="list-item"><span class="bullet">✓</span> Focus on quality sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Take monthly photos to track changes</div>
+            <div class="list-item"><span class="bullet">✓</span> Note any new symptoms that appear at the same time</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Has my hair become noticeably thinner?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I shedding more hair than I did a year ago?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have my eyebrows also changed?</div>
+            <div class="list-item"><span class="checkbox">□</span> Did the problem start suddenly?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing fatigue, weight changes, or other symptoms?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Hair loss is often treated as a cosmetic problem.<br><br>
+                But sometimes it can be one of the first visible clues that your body is under stress or experiencing changes beneath the surface.<br><br>
+                Your hair may be trying to tell you something long before other symptoms appear.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #7 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #7: Skin That Suddenly Becomes Dry, Dull, or Difficult to Manage</div>
+        <div class="chapter-subtitle">When your skincare routine stops working</div>
+
+        <img src="images/4.png" alt="Dry and Dull Skin" class="cover-image" style="margin: 20px 0;">
+
+        <div class="content-text">
+            <p>Most people experience dry skin occasionally.</p>
+
+            <p>Cold weather, low humidity, dehydration, and aging can all affect how your skin looks and feels.</p>
+
+            <p>But if your skin suddenly changes—and no moisturizer seems to help—it may be worth paying attention.</p>
+
+            <p>Your skin is your body's largest organ, and sometimes it reflects what's happening beneath the surface.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Skin that feels dry all the time</div>
+            <div class="list-item"><span class="bullet">✓</span> A dull or tired appearance</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased flaking or rough patches</div>
+            <div class="list-item"><span class="bullet">✓</span> Skin that feels tight after washing</div>
+            <div class="list-item"><span class="bullet">✓</span> More sensitivity than usual</div>
+            <div class="list-item"><span class="bullet">✓</span> Products that used to work no longer helping</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Changes in skin quality may be associated with:</p>
+
+            <ul>
+                <li>Dehydration</li>
+                <li>Poor sleep</li>
+                <li>Chronic stress</li>
+                <li>Hormonal changes</li>
+                <li>Nutritional deficiencies</li>
+                <li>Seasonal changes</li>
+                <li>Certain medications</li>
+                <li>Thyroid-related conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing persistent skin changes with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> The problem lasts for several months</div>
+            <div class="list-item"><span class="warning">⚠️</span> Skin changes appeared suddenly</div>
+            <div class="list-item"><span class="warning">⚠️</span> Moisturizers provide little relief</div>
+            <div class="list-item"><span class="warning">⚠️</span> You develop other symptoms at the same time</div>
+            <div class="list-item"><span class="warning">⚠️</span> Dryness is affecting your daily comfort</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Increase your daily water intake</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize sleep and recovery</div>
+            <div class="list-item"><span class="bullet">✓</span> Use gentle skincare products</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to changes in diet and stress</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid overly hot showers</div>
+            <div class="list-item"><span class="bullet">✓</span> Track when symptoms seem to worsen</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Has my skin changed noticeably in the last year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel dry no matter how much moisturizer I use?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I been more stressed than usual?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing fatigue or other symptoms?</div>
+            <div class="list-item"><span class="checkbox">□</span> Did the changes happen gradually or suddenly?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Healthy skin reflects more than your skincare routine.<br><br>
+                When your skin changes without an obvious reason, it may be worth looking beyond the surface and paying attention to what your body may be trying to tell you.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #8 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #8: Brittle Nails and Thinning Eyebrows</div>
+        <div class="chapter-subtitle">Small changes that are easy to miss</div>
+
+        <div class="content-text">
+            <p>Most people pay attention to their hair and skin.</p>
+
+            <p>Far fewer notice gradual changes in their nails or eyebrows.</p>
+
+            <p>Because these changes happen slowly, many people assume they're simply part of aging.</p>
+
+            <p>But sometimes these subtle changes can be early clues that your body is under stress.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Nails that break easily</div>
+            <div class="list-item"><span class="bullet">✓</span> Peeling or splitting nails</div>
+            <div class="list-item"><span class="bullet">✓</span> Slower nail growth</div>
+            <div class="list-item"><span class="bullet">✓</span> Eyebrows that appear thinner than before</div>
+            <div class="list-item"><span class="bullet">✓</span> Sparse outer edges of the eyebrows</div>
+            <div class="list-item"><span class="bullet">✓</span> Changes that seem to happen gradually over time</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Changes in nails and eyebrows may be associated with:</p>
+
+            <ul>
+                <li>Nutritional deficiencies</li>
+                <li>Chronic stress</li>
+                <li>Hormonal changes</li>
+                <li>Thyroid-related conditions</li>
+                <li>Aging</li>
+                <li>Certain medications</li>
+                <li>Poor sleep</li>
+                <li>Significant weight changes</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing these changes with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms continue for several months</div>
+            <div class="list-item"><span class="warning">⚠️</span> Eyebrows become noticeably thinner</div>
+            <div class="list-item"><span class="warning">⚠️</span> Nail quality suddenly changes</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience fatigue or other symptoms</div>
+            <div class="list-item"><span class="warning">⚠️</span> Multiple symptoms appear at the same time</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Focus on a balanced diet rich in protein</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize sleep and stress management</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated</div>
+            <div class="list-item"><span class="bullet">✓</span> Take photos every few months to track changes</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to other symptoms that appear alongside these changes</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid assuming it's "just aging"</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Are my nails weaker than they used to be?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have my eyebrows become thinner over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I have other symptoms such as fatigue or brain fog?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have these changes lasted longer than a few months?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I ignored them because they seem minor?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Your nails and eyebrows may seem like small details.<br><br>
+                But sometimes the smallest changes are the first signs that something in your body deserves a closer look.<br><br>
+                The earlier you notice patterns, the easier it becomes to understand what your body may be trying to tell you.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #9 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #9: New Dark Patches or Unexplained Skin Changes</div>
+        <div class="chapter-subtitle">When your skin starts looking different</div>
+
+        <div class="content-text">
+            <p>Most skin changes are harmless.</p>
+
+            <p>A new freckle, slight discoloration, or changes caused by sun exposure are common parts of life.</p>
+
+            <p>But when new dark patches, unusual pigmentation, or unexplained changes appear without an obvious reason, they may be worth paying attention to.</p>
+
+            <p>Your skin often reflects changes happening inside your body long before you notice symptoms elsewhere.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Dark patches that weren't there before</div>
+            <div class="list-item"><span class="bullet">✓</span> Areas of skin that appear darker than surrounding skin</div>
+            <div class="list-item"><span class="bullet">✓</span> Uneven skin tone</div>
+            <div class="list-item"><span class="bullet">✓</span> Changes in pigmentation around the neck, underarms, or face</div>
+            <div class="list-item"><span class="bullet">✓</span> Skin that looks different without a clear cause</div>
+            <div class="list-item"><span class="bullet">✓</span> New spots or discoloration that persist</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Skin discoloration may be associated with:</p>
+
+            <ul>
+                <li>Sun exposure</li>
+                <li>Hormonal changes</li>
+                <li>Aging</li>
+                <li>Certain medications</li>
+                <li>Insulin-related changes</li>
+                <li>Inflammation</li>
+                <li>Nutritional factors</li>
+                <li>Other underlying health conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing skin changes with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> The patches appear suddenly</div>
+            <div class="list-item"><span class="warning">⚠️</span> They continue spreading or darkening</div>
+            <div class="list-item"><span class="warning">⚠️</span> You develop multiple new areas of discoloration</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear at the same time</div>
+            <div class="list-item"><span class="warning">⚠️</span> The changes persist for several months</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Take photos to monitor changes over time</div>
+            <div class="list-item"><span class="bullet">✓</span> Protect your skin from excessive sun exposure</div>
+            <div class="list-item"><span class="bullet">✓</span> Keep track of when the changes first appeared</div>
+            <div class="list-item"><span class="bullet">✓</span> Note any new symptoms that occur alongside them</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid self-diagnosing based on internet searches</div>
+            <div class="list-item"><span class="bullet">✓</span> Discuss persistent changes with a healthcare professional</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Have I noticed new dark patches on my skin?</div>
+            <div class="list-item"><span class="checkbox">□</span> Did these changes appear recently?</div>
+            <div class="list-item"><span class="checkbox">□</span> Are they becoming more noticeable over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I have other symptoms at the same time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I ignored them because they don't hurt?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Not every skin change is a cause for concern.<br><br>
+                But new or unexplained changes deserve your attention.<br><br>
+                Your skin often provides visible clues about your overall health—and sometimes those clues appear long before other symptoms do.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #10 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #10: Bruises That Seem to Appear Out of Nowhere</div>
+        <div class="chapter-subtitle">When you can't remember bumping into anything</div>
+
+        <div class="content-text">
+            <p>Most bruises have a simple explanation.</p>
+
+            <p>You bump your leg on a table, hit your arm on a doorframe, and a few days later a bruise appears.</p>
+
+            <p>But sometimes bruises seem to show up without any obvious injury.</p>
+
+            <p>Many people notice them while getting dressed or looking in the mirror and have no idea where they came from.</p>
+
+            <p>Occasional unexplained bruising can happen.</p>
+
+            <p>Frequent bruising deserves attention.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Bruises appearing more often than before</div>
+            <div class="list-item"><span class="bullet">✓</span> Bruises that seem larger than expected</div>
+            <div class="list-item"><span class="bullet">✓</span> Bruises that take a long time to heal</div>
+            <div class="list-item"><span class="bullet">✓</span> Multiple bruises on your arms or legs</div>
+            <div class="list-item"><span class="bullet">✓</span> Bruising after very minor bumps</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty remembering what caused them</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Easy bruising may be associated with:</p>
+
+            <ul>
+                <li>Aging skin</li>
+                <li>Certain medications</li>
+                <li>Nutritional deficiencies</li>
+                <li>Increased physical activity</li>
+                <li>Changes in blood vessels</li>
+                <li>Chronic stress</li>
+                <li>Various underlying health conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing bruising with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Bruises appear frequently</div>
+            <div class="list-item"><span class="warning">⚠️</span> They seem larger than normal</div>
+            <div class="list-item"><span class="warning">⚠️</span> They take unusually long to heal</div>
+            <div class="list-item"><span class="warning">⚠️</span> You notice bruises without any known injury</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside them</div>
+            <div class="list-item"><span class="warning">⚠️</span> The pattern is new or getting worse</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Take photos to monitor changes</div>
+            <div class="list-item"><span class="bullet">✓</span> Keep track of when bruises appear</div>
+            <div class="list-item"><span class="bullet">✓</span> Note any medications or supplements you're taking</div>
+            <div class="list-item"><span class="bullet">✓</span> Focus on a balanced, nutrient-rich diet</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to any additional symptoms</div>
+            <div class="list-item"><span class="bullet">✓</span> Discuss persistent concerns with your healthcare provider</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Am I bruising more easily than I used to?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do bruises appear without a clear reason?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have they become more frequent recently?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do they take a long time to fade?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing fatigue or other symptoms at the same time?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional bruises are a normal part of life.<br><br>
+                But if bruising becomes frequent, unexplained, or noticeably different from your usual experience, it may be worth paying closer attention.<br><br>
+                Sometimes the smallest visible changes can provide important clues about your overall health.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 3: Energy & Sleep Warning Signs -->
+    <div class="page" style="background: #f0f0f0; padding: 60px 40px; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 42px; color: #c41e3a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">🔴 SECTION 3</h1>
+            <h2 style="font-size: 32px; color: #1a1a1a; margin-bottom: 15px;">Energy & Sleep Warning Signs</h2>
+            <p style="font-size: 18px; color: #666; font-style: italic;">(5 Symptoms)</p>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #11 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #11: Waking Up Tired — Even After a Full Night's Sleep</div>
+        <div class="chapter-subtitle">When sleep doesn't feel restorative</div>
+
+        <img src="images/5.png" alt="Waking Up Tired" class="cover-image" style="margin: 20px 0;">
+
+        <div class="content-text">
+            <p>Most people expect to feel refreshed after 7–9 hours of sleep.</p>
+
+            <p>But for some people, morning feels just as exhausting as the night before.</p>
+
+            <p>You wake up tired. You hit snooze multiple times. You need coffee before you can function.</p>
+
+            <p>And by the time you get out of bed, you're already counting down the hours until you can go back to sleep.</p>
+
+            <p>This isn't always "just getting older."</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Waking up exhausted despite getting enough sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling tired within an hour of waking</div>
+            <div class="list-item"><span class="bullet">✓</span> Needing caffeine immediately</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty concentrating in the morning</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling like you never fully recharge</div>
+            <div class="list-item"><span class="bullet">✓</span> Low energy throughout the day</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Persistent morning fatigue may be associated with:</p>
+
+            <ul>
+                <li>Poor sleep quality</li>
+                <li>Chronic stress</li>
+                <li>Sleep disorders</li>
+                <li>Hormonal changes</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Nutritional deficiencies</li>
+                <li>Thyroid-related conditions</li>
+                <li>Burnout</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing fatigue with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It happens most days of the week</div>
+            <div class="list-item"><span class="warning">⚠️</span> It's affecting your work or daily life</div>
+            <div class="list-item"><span class="warning">⚠️</span> You regularly sleep 7–9 hours but still feel exhausted</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms have persisted for several months</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside fatigue</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Maintain a consistent sleep schedule</div>
+            <div class="list-item"><span class="bullet">✓</span> Limit screen time before bed</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid excessive caffeine late in the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize stress management</div>
+            <div class="list-item"><span class="bullet">✓</span> Track your sleep and energy levels</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to other symptoms that occur alongside fatigue</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I wake up tired most mornings?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I rely on caffeine to get started?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel refreshed after sleeping?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has my energy declined over the last year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I accepted exhaustion as normal?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Feeling tired after a bad night's sleep is normal.<br><br>
+                Feeling tired after a good night's sleep is worth paying attention to.<br><br>
+                Your body isn't designed to run on empty every day.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #12 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #12: Crashing in the Afternoon and Struggling to Stay Productive</div>
+        <div class="chapter-subtitle">When your energy disappears halfway through the day</div>
+
+        <div class="content-text">
+            <p>Most people experience an occasional afternoon slump.</p>
+
+            <p>But if you feel like your battery completely dies every day between 2–4 p.m., your body may be trying to tell you something.</p>
+
+            <p>Many people assume it's normal.</p>
+
+            <p>So they reach for another coffee, an energy drink, or something sugary just to keep going.</p>
+
+            <p>The problem is that temporary energy boosts don't always address the reason you're feeling drained.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> A major energy drop in the afternoon</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty focusing or concentrating</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling sleepy at your desk</div>
+            <div class="list-item"><span class="bullet">✓</span> Craving sugar or caffeine</div>
+            <div class="list-item"><span class="bullet">✓</span> Lower motivation and productivity</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling better again later in the evening</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Afternoon energy crashes may be associated with:</p>
+
+            <ul>
+                <li>Poor sleep quality</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Skipping meals</li>
+                <li>High stress levels</li>
+                <li>Dehydration</li>
+                <li>Nutritional deficiencies</li>
+                <li>Burnout</li>
+                <li>Lack of physical activity</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider taking a closer look if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> The crash happens almost every day</div>
+            <div class="list-item"><span class="warning">⚠️</span> You rely on caffeine to push through it</div>
+            <div class="list-item"><span class="warning">⚠️</span> It's affecting your work performance</div>
+            <div class="list-item"><span class="warning">⚠️</span> You feel mentally foggy or irritable</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside fatigue</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Eat balanced meals that include protein and fiber</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Take short movement breaks</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize quality sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid relying solely on caffeine for energy</div>
+            <div class="list-item"><span class="bullet">✓</span> Track when crashes occur and what happens beforehand</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I experience an energy crash most afternoons?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I crave sugar or caffeine when it happens?</div>
+            <div class="list-item"><span class="checkbox">□</span> Does my productivity drop significantly?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has this pattern existed for months?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I accepted it as a normal part of life?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                A brief afternoon dip in energy is common.<br><br>
+                A daily energy crash that leaves you struggling to function deserves attention.<br><br>
+                Your body may be giving you clues about habits, stress levels, sleep quality, or other factors affecting your overall health.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #13 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #13: Waking Up Between 2–4 A.M. on a Regular Basis</div>
+        <div class="chapter-subtitle">When your body won't let you sleep through the night</div>
+
+        <div class="content-text">
+            <p>Everyone wakes up occasionally.</p>
+
+            <p>A stressful day, a noisy environment, or a late-night meal can sometimes interrupt sleep.</p>
+
+            <p>But if you consistently find yourself awake between 2–4 a.m., night after night, it's worth paying attention.</p>
+
+            <p>Many people fall back asleep and forget about it.</p>
+
+            <p>Others spend an hour staring at the ceiling, wondering why they're awake when they're exhausted.</p>
+
+            <p>Over time, interrupted sleep can affect energy, mood, focus, and overall well-being.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Waking up around the same time every night</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty falling back asleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Racing thoughts in the middle of the night</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling alert despite being tired</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling exhausted the next morning</div>
+            <div class="list-item"><span class="bullet">✓</span> Poor concentration during the day</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Frequent nighttime waking may be associated with:</p>
+
+            <ul>
+                <li>Stress and anxiety</li>
+                <li>Poor sleep habits</li>
+                <li>Hormonal changes</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Sleep disorders</li>
+                <li>Alcohol consumption</li>
+                <li>Late-night eating</li>
+                <li>Environmental disruptions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider taking a closer look if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It happens multiple times per week</div>
+            <div class="list-item"><span class="warning">⚠️</span> The pattern has continued for months</div>
+            <div class="list-item"><span class="warning">⚠️</span> You feel exhausted during the day</div>
+            <div class="list-item"><span class="warning">⚠️</span> Your mood or productivity is affected</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside sleep problems</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Maintain a consistent bedtime</div>
+            <div class="list-item"><span class="bullet">✓</span> Limit screen exposure before sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid heavy meals late at night</div>
+            <div class="list-item"><span class="bullet">✓</span> Reduce caffeine intake later in the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Keep your bedroom cool, dark, and quiet</div>
+            <div class="list-item"><span class="bullet">✓</span> Track when nighttime waking occurs</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I wake up at nearly the same time each night?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has this been happening for several months?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I struggle to fall back asleep?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I tired during the day because of it?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I accepted poor sleep as normal?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional sleep interruptions happen to everyone.<br><br>
+                But regularly waking up between 2–4 a.m. may be a sign that your body is struggling to fully recover during the night.<br><br>
+                Quality sleep is one of the foundations of long-term health—and your body notices when it's missing.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #14 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #14: Needing Caffeine Just to Get Through the Day</div>
+        <div class="chapter-subtitle">When coffee becomes a survival tool</div>
+
+        <div class="content-text">
+            <p>There's nothing wrong with enjoying a cup of coffee.</p>
+
+            <p>For many people, it's part of a healthy daily routine.</p>
+
+            <p>But if caffeine feels less like a choice and more like a necessity, it may be worth paying attention.</p>
+
+            <p>Many people don't realize how dependent they've become on caffeine until they try to go without it.</p>
+
+            <p>Without coffee, they feel exhausted, unfocused, irritable, or unable to function normally.</p>
+
+            <p>That's often a sign that something deeper may be affecting energy levels.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Needing coffee immediately after waking up</div>
+            <div class="list-item"><span class="bullet">✓</span> Drinking multiple cups throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling unable to focus without caffeine</div>
+            <div class="list-item"><span class="bullet">✓</span> Energy crashes when caffeine wears off</div>
+            <div class="list-item"><span class="bullet">✓</span> Irritability or headaches when you skip it</div>
+            <div class="list-item"><span class="bullet">✓</span> Constantly searching for your next energy boost</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Heavy reliance on caffeine may be associated with:</p>
+
+            <ul>
+                <li>Poor sleep quality</li>
+                <li>Chronic stress</li>
+                <li>Burnout</li>
+                <li>Overwork</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Nutritional deficiencies</li>
+                <li>Dehydration</li>
+                <li>Lack of recovery time</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider taking a closer look if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> You feel unable to function without caffeine</div>
+            <div class="list-item"><span class="warning">⚠️</span> You're drinking more caffeine than you used to</div>
+            <div class="list-item"><span class="warning">⚠️</span> Your energy still feels low despite caffeine</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience frequent crashes</div>
+            <div class="list-item"><span class="warning">⚠️</span> Sleep quality is getting worse</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Prioritize sleep before increasing caffeine</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Eat regular, balanced meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Reduce caffeine gradually rather than quitting suddenly</div>
+            <div class="list-item"><span class="bullet">✓</span> Take short breaks throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Track your energy levels without relying on coffee alone</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I need caffeine to feel normal?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I drinking more caffeine than I did a year ago?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I experience energy crashes after coffee wears off?</div>
+            <div class="list-item"><span class="checkbox">□</span> Is caffeine affecting my sleep?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I become dependent on it to get through the day?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Coffee isn't the problem.<br><br>
+                But if caffeine has become your primary source of energy, your body may be asking for something more important: rest, recovery, and a closer look at what's draining your energy in the first place.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #15 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #15: Feeling Exhausted After Meals Instead of Energized</div>
+        <div class="chapter-subtitle">When food leaves you tired, not fueled</div>
+
+        <div class="content-text">
+            <p>Food is supposed to provide energy.</p>
+
+            <p>Yet many people find themselves feeling sleepy, sluggish, or mentally foggy shortly after eating.</p>
+
+            <p>Some even feel the need to lie down, grab another coffee, or push through overwhelming fatigue after lunch.</p>
+
+            <p>Occasionally, this can happen after a very large meal.</p>
+
+            <p>But if it happens regularly, it's worth paying attention.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Feeling sleepy within an hour after eating</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty concentrating after meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Brain fog in the afternoon</div>
+            <div class="list-item"><span class="bullet">✓</span> A strong desire to nap</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling physically heavy or sluggish</div>
+            <div class="list-item"><span class="bullet">✓</span> Energy returning several hours later</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Post-meal fatigue may be associated with:</p>
+
+            <ul>
+                <li>Large meals</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Poor sleep quality</li>
+                <li>High intake of processed foods</li>
+                <li>Stress</li>
+                <li>Dehydration</li>
+                <li>Digestive issues</li>
+                <li>Sedentary lifestyle habits</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider taking a closer look if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It happens after most meals</div>
+            <div class="list-item"><span class="warning">⚠️</span> The fatigue is affecting your productivity</div>
+            <div class="list-item"><span class="warning">⚠️</span> You regularly need caffeine after eating</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms are becoming more noticeable</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside the fatigue</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to portion sizes</div>
+            <div class="list-item"><span class="bullet">✓</span> Include protein and fiber with meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Take a short walk after eating</div>
+            <div class="list-item"><span class="bullet">✓</span> Track which meals leave you feeling your best</div>
+            <div class="list-item"><span class="bullet">✓</span> Monitor your energy levels for 1–2 weeks</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I often feel sleepy after eating?</div>
+            <div class="list-item"><span class="checkbox">□</span> Does my concentration drop after meals?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I rely on caffeine to recover?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has this become part of my daily routine?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I experience other symptoms at the same time?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Feeling slightly relaxed after a meal is normal.<br><br>
+                Feeling completely drained after eating is a signal worth noticing.<br><br>
+                Your body should feel nourished by food—not consistently exhausted because of it.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: Hormone Warning Signs -->
+    <div class="page" style="background: #f0f0f0; padding: 60px 40px; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 42px; color: #c41e3a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">🔴 SECTION 4</h1>
+            <h2 style="font-size: 32px; color: #1a1a1a; margin-bottom: 15px;">Hormone Warning Signs</h2>
+            <p style="font-size: 18px; color: #666; font-style: italic;">(4 Symptoms)</p>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #16 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #16: Unexplained Weight Gain</div>
+        <div class="chapter-subtitle">When the scale keeps going up—even though nothing has changed</div>
+
+        <img src="images/6.png" alt="Unexplained Weight Gain" class="cover-image" style="margin: 20px 0;">
+
+        <div class="content-text">
+            <p>Most people assume weight gain is simple:</p>
+
+            <p>Eat more. Move less. Gain weight.</p>
+
+            <p>But real life isn't always that straightforward.</p>
+
+            <p>Many people notice the number on the scale creeping upward despite eating the same foods, following the same routine, and making no major lifestyle changes.</p>
+
+            <p>When that happens, it's worth paying attention.</p>
+
+            <p>Your body weight can be influenced by far more than calories alone.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Gradual weight gain over months or years</div>
+            <div class="list-item"><span class="bullet">✓</span> Weight gain despite unchanged eating habits</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased fat around the abdomen</div>
+            <div class="list-item"><span class="bullet">✓</span> Clothes fitting tighter than before</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty losing weight compared to the past</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling frustrated because your efforts no longer seem to work</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Unexplained weight gain may be associated with:</p>
+
+            <ul>
+                <li>Hormonal changes</li>
+                <li>Chronic stress</li>
+                <li>Poor sleep quality</li>
+                <li>Aging-related changes</li>
+                <li>Certain medications</li>
+                <li>Reduced physical activity</li>
+                <li>Thyroid-related conditions</li>
+                <li>Changes in metabolism</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing weight changes with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Weight gain seems unexplained</div>
+            <div class="list-item"><span class="warning">⚠️</span> It continues despite healthy habits</div>
+            <div class="list-item"><span class="warning">⚠️</span> It is accompanied by fatigue</div>
+            <div class="list-item"><span class="warning">⚠️</span> You notice other symptoms appearing at the same time</div>
+            <div class="list-item"><span class="warning">⚠️</span> The change affects your quality of life</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Track your weight over time instead of day-to-day</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize protein-rich meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Focus on sleep quality</div>
+            <div class="list-item"><span class="bullet">✓</span> Manage stress levels</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Keep a symptom journal</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to other changes happening alongside weight gain</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Has my weight increased without major lifestyle changes?</div>
+            <div class="list-item"><span class="checkbox">□</span> Is it harder to lose weight than it used to be?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing fatigue or poor sleep?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I noticed changes in mood or energy?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have these changes developed gradually over time?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Weight gain isn't always just about willpower.<br><br>
+                Sometimes it's one of the first signs that something in your body has changed.<br><br>
+                The goal isn't to blame yourself.<br><br>
+                The goal is to understand the bigger picture and pay attention to the signals your body may be sending.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #17 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #17: PMS Symptoms That Disrupt Your Daily Life</div>
+        <div class="chapter-subtitle">When "that time of the month" takes over your life</div>
+
+        <div class="content-text">
+            <p>Many women experience some discomfort before their period.</p>
+
+            <p>Mild cramps, mood changes, and temporary bloating can be a normal part of the menstrual cycle.</p>
+
+            <p>But if your symptoms are so intense that they affect your work, relationships, sleep, or daily routine, they shouldn't simply be dismissed.</p>
+
+            <p>You don't have to accept feeling miserable every month.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Severe mood swings before your period</div>
+            <div class="list-item"><span class="bullet">✓</span> Intense fatigue</div>
+            <div class="list-item"><span class="bullet">✓</span> Significant bloating</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty concentrating</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased anxiety or emotional sensitivity</div>
+            <div class="list-item"><span class="bullet">✓</span> Symptoms that interfere with daily life</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling like a completely different person for several days each month</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>More severe PMS symptoms may be influenced by:</p>
+
+            <ul>
+                <li>Hormonal fluctuations</li>
+                <li>Stress</li>
+                <li>Poor sleep quality</li>
+                <li>Nutritional factors</li>
+                <li>Lack of physical activity</li>
+                <li>Individual sensitivity to hormonal changes</li>
+                <li>Certain underlying health conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing PMS symptoms with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms interfere with work or relationships</div>
+            <div class="list-item"><span class="warning">⚠️</span> You dread certain weeks of every month</div>
+            <div class="list-item"><span class="warning">⚠️</span> Emotional symptoms feel overwhelming</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms seem to be getting worse</div>
+            <div class="list-item"><span class="warning">⚠️</span> Your quality of life is being affected</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Track your symptoms throughout your cycle</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize sleep and recovery</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Manage stress levels</div>
+            <div class="list-item"><span class="bullet">✓</span> Maintain regular eating habits</div>
+            <div class="list-item"><span class="bullet">✓</span> Bring a symptom log to medical appointments</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do my symptoms affect my daily life?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel significantly different before my period?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have symptoms become worse over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I struggle with mood changes each month?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I accepted severe symptoms as "normal"?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Experiencing some PMS symptoms is common.<br><br>
+                Having symptoms that regularly disrupt your life deserves attention.<br><br>
+                Your menstrual cycle can provide valuable information about your overall health—and paying attention to those patterns may help you better understand your body.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #18 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #18: Irritability, Mood Swings, or Feeling Unlike Yourself</div>
+        <div class="chapter-subtitle">When your emotions feel out of character</div>
+
+        <div class="content-text">
+            <p>Everyone gets frustrated sometimes.</p>
+
+            <p>Stressful days, lack of sleep, work pressure, and life challenges can affect anyone's mood.</p>
+
+            <p>But if you find yourself becoming unusually irritable, emotionally reactive, or feeling like a different person than you used to be, it's worth paying attention.</p>
+
+            <p>Many people blame themselves.</p>
+
+            <p>They assume they're becoming impatient, emotional, or difficult.</p>
+
+            <p>In reality, mood changes can sometimes be influenced by factors happening inside the body—not just what's happening around you.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Feeling irritated by things that never used to bother you</div>
+            <div class="list-item"><span class="bullet">✓</span> Mood swings that seem unpredictable</div>
+            <div class="list-item"><span class="bullet">✓</span> Increased emotional sensitivity</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling overwhelmed more easily</div>
+            <div class="list-item"><span class="bullet">✓</span> Anxiety or restlessness</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty managing stress</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling unlike your usual self</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Mood changes may be associated with:</p>
+
+            <ul>
+                <li>Hormonal fluctuations</li>
+                <li>Poor sleep quality</li>
+                <li>Chronic stress</li>
+                <li>Burnout</li>
+                <li>Blood sugar fluctuations</li>
+                <li>Nutritional deficiencies</li>
+                <li>Major life changes</li>
+                <li>Certain health conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing mood changes with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms persist for several months</div>
+            <div class="list-item"><span class="warning">⚠️</span> Mood changes affect your relationships</div>
+            <div class="list-item"><span class="warning">⚠️</span> You feel emotionally overwhelmed most days</div>
+            <div class="list-item"><span class="warning">⚠️</span> Sleep problems occur alongside mood changes</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear at the same time</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Prioritize quality sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Reduce unnecessary stress where possible</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Eat regular, balanced meals</div>
+            <div class="list-item"><span class="bullet">✓</span> Track your mood patterns</div>
+            <div class="list-item"><span class="bullet">✓</span> Notice whether symptoms follow a monthly pattern</div>
+            <div class="list-item"><span class="bullet">✓</span> Discuss persistent concerns with a healthcare professional</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Am I more irritable than I used to be?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I experience unexpected mood swings?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have loved ones commented on changes in my mood?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I sleeping well?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel like a different version of myself lately?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Mood changes aren't always "just stress."<br><br>
+                Sometimes they can be one of the earliest signs that your body is under pressure or experiencing changes beneath the surface.<br><br>
+                Pay attention to the pattern—not just the emotion.<br><br>
+                Your body and mind are more connected than you may realize.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #19 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #19: Constantly Cold Hands and Feet</div>
+        <div class="chapter-subtitle">When everyone else feels comfortable—but you're freezing</div>
+
+        <div class="content-text">
+            <p>Some people naturally prefer warmer temperatures.</p>
+
+            <p>But if your hands and feet are almost always cold, regardless of the season, it may be worth paying attention.</p>
+
+            <p>Many people dismiss this symptom because it doesn't seem serious.</p>
+
+            <p>They carry extra sweaters, wear thick socks, or joke about always being cold.</p>
+
+            <p>Yet persistent cold sensitivity can sometimes be one of the body's earliest clues that something has changed.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Cold hands even in warm rooms</div>
+            <div class="list-item"><span class="bullet">✓</span> Feet that never seem to warm up</div>
+            <div class="list-item"><span class="bullet">✓</span> Frequently needing extra layers</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling colder than the people around you</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty warming up once you're cold</div>
+            <div class="list-item"><span class="bullet">✓</span> Cold extremities accompanied by low energy</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Cold hands and feet may be associated with:</p>
+
+            <ul>
+                <li>Poor circulation</li>
+                <li>Hormonal changes</li>
+                <li>Thyroid-related conditions</li>
+                <li>Low body weight</li>
+                <li>Stress</li>
+                <li>Lack of physical activity</li>
+                <li>Nutritional deficiencies</li>
+                <li>Certain medical conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing this symptom with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It occurs year-round</div>
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms seem to be getting worse</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience fatigue at the same time</div>
+            <div class="list-item"><span class="warning">⚠️</span> Your skin changes color in response to cold</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear alongside it</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Dress appropriately for cold environments</div>
+            <div class="list-item"><span class="bullet">✓</span> Monitor when symptoms occur</div>
+            <div class="list-item"><span class="bullet">✓</span> Prioritize balanced nutrition</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to changes in energy levels</div>
+            <div class="list-item"><span class="bullet">✓</span> Track any additional symptoms that develop</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Are my hands or feet cold most days?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I feel colder than other people around me?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I also experiencing fatigue?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has this become more noticeable over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I ignored it because it seems minor?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Being cold occasionally is normal.<br><br>
+                Feeling cold all the time may be your body's way of asking for attention.<br><br>
+                While it's often harmless, persistent cold hands and feet can sometimes be one piece of a larger health picture that's worth understanding.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 5: Warning Signs Most People Ignore -->
+    <div class="page" style="background: #f0f0f0; padding: 60px 40px; display: flex; align-items: center; justify-content: center;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 42px; color: #c41e3a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">🔴 SECTION 5</h1>
+            <h2 style="font-size: 32px; color: #1a1a1a; margin-bottom: 15px;">Warning Signs Most People Ignore</h2>
+            <p style="font-size: 18px; color: #666; font-style: italic;">(4 Symptoms)</p>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #21 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #21: Frequent Trips to the Bathroom at Night</div>
+        <div class="chapter-subtitle">When your sleep keeps getting interrupted</div>
+
+        <div class="content-text">
+            <p>Getting up once in a while to use the bathroom is normal.</p>
+
+            <p>But when nighttime bathroom visits become part of your routine, it's worth paying attention—especially if your sleep no longer feels restorative.</p>
+
+            <p>Many people assume waking up to urinate is simply a normal part of aging. Sometimes it is. Other times, the bigger issue is that your body isn't getting uninterrupted rest.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Waking up one or more times every night</div>
+            <div class="list-item"><span class="bullet">✓</span> Difficulty falling back asleep afterward</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling tired or irritable in the morning</div>
+            <div class="list-item"><span class="bullet">✓</span> Daytime fatigue or brain fog</div>
+            <div class="list-item"><span class="bullet">✓</span> Planning evening activities around bathroom access</div>
+            <div class="list-item"><span class="bullet">✓</span> Sleep that feels fragmented or unrefreshing</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Frequent nighttime urination may be associated with:</p>
+
+            <ul>
+                <li>Drinking fluids late in the evening</li>
+                <li>Caffeine or alcohol consumption</li>
+                <li>Poor sleep quality or sleep disorders</li>
+                <li>Certain medications</li>
+                <li>Hormonal changes</li>
+                <li>Bladder-related conditions</li>
+                <li>Aging-related changes</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing this symptom with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It happens most nights</div>
+            <div class="list-item"><span class="warning">⚠️</span> You wake up multiple times per night</div>
+            <div class="list-item"><span class="warning">⚠️</span> Your sleep quality is suffering</div>
+            <div class="list-item"><span class="warning">⚠️</span> Daytime fatigue becomes a problem</div>
+            <div class="list-item"><span class="warning">⚠️</span> The symptom is getting worse over time</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Reduce fluids 2–3 hours before bedtime</div>
+            <div class="list-item"><span class="bullet">✓</span> Limit caffeine later in the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoid alcohol close to bedtime</div>
+            <div class="list-item"><span class="bullet">✓</span> Track how often you wake up</div>
+            <div class="list-item"><span class="bullet">✓</span> Monitor your sleep quality each morning</div>
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to other symptoms that appear alongside it</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I wake up to urinate most nights?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has this become more frequent over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I struggle to fall back asleep afterward?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I tired during the day because of it?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have I assumed it's just a normal part of aging?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                One bathroom trip during the night may not be a concern.<br><br>
+                Frequent interruptions night after night can affect your sleep, energy, and quality of life.<br><br>
+                Sometimes the symptom you notice isn't the real problem—it's what the symptom may be telling you about your overall health.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #22 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #22: Getting Short of Breath After a Few Flights of Stairs</div>
+        <div class="chapter-subtitle">When everyday activities feel harder than they should</div>
+
+        <div class="content-text">
+            <p>Most people expect to breathe heavier after intense exercise—that's normal.</p>
+
+            <p>But if one or two flights of stairs leave you unusually winded, exhausted, or needing to stop and catch your breath, your body may be signaling that something deserves a closer look.</p>
+
+            <p>Many people blame aging, busy schedules, or being out of shape. Sometimes those factors play a role. Sometimes it's more than that.</p>
+
+            <div class="section-title">What Does This Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Feeling unusually winded after climbing stairs</div>
+            <div class="list-item"><span class="bullet">✓</span> Needing extra time to recover after light activity</div>
+            <div class="list-item"><span class="bullet">✓</span> Avoiding stairs whenever possible</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling out of breath during routine tasks</div>
+            <div class="list-item"><span class="bullet">✓</span> Lower exercise tolerance than before</div>
+            <div class="list-item"><span class="bullet">✓</span> Fatigue that seems disproportionate to the activity</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Shortness of breath may be associated with:</p>
+
+            <ul>
+                <li>Physical deconditioning</li>
+                <li>Poor sleep quality</li>
+                <li>Stress and anxiety</li>
+                <li>Anemia</li>
+                <li>Excess body weight</li>
+                <li>Respiratory conditions</li>
+                <li>Cardiovascular conditions</li>
+                <li>Other underlying health issues</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing this symptom with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> It appears suddenly</div>
+            <div class="list-item"><span class="warning">⚠️</span> It's getting progressively worse</div>
+            <div class="list-item"><span class="warning">⚠️</span> It interferes with daily activities</div>
+            <div class="list-item"><span class="warning">⚠️</span> You experience dizziness or chest discomfort</div>
+            <div class="list-item"><span class="warning">⚠️</span> Fatigue occurs alongside shortness of breath</div>
+            <div class="list-item"><span class="warning">⚠️</span> Recovery takes longer than expected</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Pay attention to when symptoms occur</div>
+            <div class="list-item"><span class="bullet">✓</span> Track whether the problem is improving or worsening</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active within your comfort level</div>
+            <div class="list-item"><span class="bullet">✓</span> Monitor your energy levels throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Note any other symptoms that appear at the same time</div>
+            <div class="list-item"><span class="bullet">✓</span> Discuss persistent symptoms with a healthcare professional</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Am I more out of breath than I was a year ago?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do stairs feel significantly harder than they used to?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I avoid activity because of fatigue?</div>
+            <div class="list-item"><span class="checkbox">□</span> Have symptoms become more noticeable over time?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I experiencing other symptoms alongside breathlessness?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Getting winded after intense exercise is normal.<br><br>
+                Getting short of breath during everyday activities may be worth a closer look.<br><br>
+                Your body is designed to support movement, and changes in your ability to perform routine tasks can provide important clues about your overall health.
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Page - Symptom #23 -->
+    <div class="page">
+        <div class="chapter-title">Symptom #23: Forgetfulness, Poor Concentration, and Brain Fog</div>
+        <div class="chapter-subtitle">When your mind doesn't feel as sharp as it used to</div>
+
+        <div class="content-text">
+            <p>Everyone forgets things occasionally—that's part of being human.</p>
+
+            <p>But when forgetfulness, poor concentration, and mental fatigue become regular features of your day, it's worth paying attention. Many people describe it as feeling like their brain is operating through a cloud.</p>
+
+            <p>Brain fog is often one of the first places your body shows the effects of stress, poor sleep, hormonal shifts, or nutritional gaps.</p>
+
+            <div class="section-title">What Does Brain Fog Look Like?</div>
+
+            <p>You may notice:</p>
+
+            <div class="list-item"><span class="bullet">✓</span> Difficulty concentrating on simple tasks</div>
+            <div class="list-item"><span class="bullet">✓</span> Forgetting words during conversations</div>
+            <div class="list-item"><span class="bullet">✓</span> Losing your train of thought</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling mentally slow or sluggish</div>
+            <div class="list-item"><span class="bullet">✓</span> Trouble remembering information you just learned</div>
+            <div class="list-item"><span class="bullet">✓</span> Feeling overwhelmed by tasks that used to feel easy</div>
+
+            <div class="section-title">Common Causes</div>
+
+            <p>Brain fog may be associated with:</p>
+
+            <ul>
+                <li>Poor sleep quality</li>
+                <li>Chronic stress or burnout</li>
+                <li>Hormonal changes</li>
+                <li>Nutritional deficiencies</li>
+                <li>Dehydration</li>
+                <li>Lack of physical activity</li>
+                <li>Various underlying health conditions</li>
+            </ul>
+
+            <div class="section-title">When Should You Pay Attention?</div>
+
+            <p>Consider discussing brain fog with your healthcare provider if:</p>
+
+            <div class="list-item"><span class="warning">⚠️</span> Symptoms persist for several months</div>
+            <div class="list-item"><span class="warning">⚠️</span> Concentration problems affect work or daily life</div>
+            <div class="list-item"><span class="warning">⚠️</span> Memory issues seem to be getting worse</div>
+            <div class="list-item"><span class="warning">⚠️</span> Fatigue occurs alongside mental fog</div>
+            <div class="list-item"><span class="warning">⚠️</span> Other symptoms appear at the same time</div>
+
+            <div class="section-title">What To Do Next</div>
+
+            <div class="list-item"><span class="bullet">✓</span> Prioritize sleep and recovery</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay hydrated throughout the day</div>
+            <div class="list-item"><span class="bullet">✓</span> Reduce unnecessary stress where possible</div>
+            <div class="list-item"><span class="bullet">✓</span> Take regular breaks from screens</div>
+            <div class="list-item"><span class="bullet">✓</span> Stay physically active</div>
+            <div class="list-item"><span class="bullet">✓</span> Track when symptoms are better or worse</div>
+
+            <div class="section-title">Quick Self-Check</div>
+
+            <div class="list-item"><span class="checkbox">□</span> Do I struggle to concentrate more than I used to?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I forgetting simple things regularly?</div>
+            <div class="list-item"><span class="checkbox">□</span> Do I often lose my train of thought?</div>
+            <div class="list-item"><span class="checkbox">□</span> Has my mental clarity declined over the last year?</div>
+            <div class="list-item"><span class="checkbox">□</span> Am I also experiencing fatigue, poor sleep, or mood changes?</div>
+
+            <div class="key-takeaway">
+                <strong>Key Takeaway</strong><br><br>
+                Occasional forgetfulness is normal.<br><br>
+                Persistent brain fog deserves attention.<br><br>
+                Your brain is often one of the first places where stress, poor sleep, hormonal changes, and other health challenges begin to show up. If your mind doesn't feel like itself, don't ignore it.
+            </div>
+        </div>
+    </div>
+
+    <!-- BONUS #1: Self-Assessment Checklist -->
+    <div class="page">
+        <div class="chapter-title">🎁 BONUS #1</div>
+        <div class="chapter-subtitle">My Body Signals Self-Assessment Checklist</div>
+
+        <div class="content-text">
+            <p><strong>Instructions:</strong> Check every symptom you've experienced regularly during the last 6 months.</p>
+
+            <div class="section-title">Digestion</div>
+            <div class="list-item"><span class="checkbox">☐</span> Bloating after meals</div>
+            <div class="list-item"><span class="checkbox">☐</span> Frequent heartburn</div>
+            <div class="list-item"><span class="checkbox">☐</span> Changes in bowel habits</div>
+            <div class="list-item"><span class="checkbox">☐</span> Frequent sugar cravings</div>
+            <div class="list-item"><span class="checkbox">☐</span> Morning nausea</div>
+
+            <div class="section-title">Skin & Hair</div>
+            <div class="list-item"><span class="checkbox">☐</span> Excessive hair loss</div>
+            <div class="list-item"><span class="checkbox">☐</span> Dry or dull skin</div>
+            <div class="list-item"><span class="checkbox">☐</span> Brittle nails</div>
+            <div class="list-item"><span class="checkbox">☐</span> Thinning eyebrows</div>
+            <div class="list-item"><span class="checkbox">☐</span> Unexplained skin changes</div>
+
+            <div class="section-title">Energy & Sleep</div>
+            <div class="list-item"><span class="checkbox">☐</span> Waking up tired</div>
+            <div class="list-item"><span class="checkbox">☐</span> Afternoon energy crashes</div>
+            <div class="list-item"><span class="checkbox">☐</span> Waking up during the night</div>
+            <div class="list-item"><span class="checkbox">☐</span> Dependence on caffeine</div>
+            <div class="list-item"><span class="checkbox">☐</span> Fatigue after meals</div>
+
+            <div class="section-title">Hormones</div>
+            <div class="list-item"><span class="checkbox">☐</span> Unexplained weight gain</div>
+            <div class="list-item"><span class="checkbox">☐</span> Severe PMS symptoms</div>
+            <div class="list-item"><span class="checkbox">☐</span> Mood swings</div>
+            <div class="list-item"><span class="checkbox">☐</span> Cold hands and feet</div>
+
+            <div class="section-title">Often Ignored</div>
+            <div class="list-item"><span class="checkbox">☐</span> Snoring</div>
+            <div class="list-item"><span class="checkbox">☐</span> Frequent nighttime urination</div>
+            <div class="list-item"><span class="checkbox">☐</span> Shortness of breath</div>
+            <div class="list-item"><span class="checkbox">☐</span> Brain fog</div>
+
+            <div class="section-title">Results</div>
+            <p>0–2 Symptoms → Continue monitoring</p>
+            <p>3–5 Symptoms → Consider tracking patterns more closely</p>
+            <p>6+ Symptoms → Consider discussing symptoms with a healthcare professional</p>
+
+            <p><strong>Date Completed:</strong> ____________________</p>
+        </div>
+    </div>
+
+    <!-- BONUS #2: 30-Day Symptom Tracker -->
+    <div class="page">
+        <div class="chapter-title">🎁 BONUS #2</div>
+        <div class="chapter-subtitle">30-Day Symptom Tracker</div>
+
+        <div class="content-text">
+            <p>Use this tracker to log daily energy, sleep, mood, digestion, and any symptoms you notice.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Energy (1-10)</th>
+                        <th>Sleep (1-10)</th>
+                        <th>Mood (1-10)</th>
+                        <th>Digestion (Good/Fair/Poor)</th>
+                        <th>Symptoms / Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Day 1</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 2</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 3</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 4</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 5</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 6</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 7</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 8</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 9</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 10</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 11</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 12</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 13</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 14</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 15</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 16</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 17</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 18</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 19</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 20</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 21</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 22</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 23</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 24</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 25</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 26</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 27</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 28</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 29</td><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td>Day 30</td><td></td><td></td><td></td><td></td><td></td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-title">Weekly Review</div>
+            <p><strong>Week #:</strong> ____________________</p>
+            <p><strong>Most common symptom:</strong> __________________________________________</p>
+            <p><strong>Worst symptom:</strong> _________________________________________________</p>
+            <p><strong>What improved?</strong> ________________________________________________</p>
+            <p><strong>Possible triggers:</strong> ______________________________________________</p>
+        </div>
+    </div>
+
+    <!-- BONUS #3: Doctor Visit Preparation Worksheet -->
+    <div class="page">
+        <div class="chapter-title">🎁 BONUS #3</div>
+        <div class="chapter-subtitle">Doctor Visit Preparation Worksheet</div>
+
+        <div class="content-text">
+            <div class="section-title">My Main Symptoms</div>
+            <p>1. ________________________________________________</p>
+            <p>2. ________________________________________________</p>
+            <p>3. ________________________________________________</p>
+
+            <div class="section-title">When Did They Start?</div>
+            <p>___________________________________________________</p>
+
+            <div class="section-title">How Often Do They Occur?</div>
+            <p>___________________________________________________</p>
+
+            <div class="section-title">What Makes Them Worse?</div>
+            <p>___________________________________________________</p>
+
+            <div class="section-title">What Makes Them Better?</div>
+            <p>___________________________________________________</p>
+
+            <div class="section-title">Other Symptoms I'm Experiencing</div>
+            <div class="list-item"><span class="checkbox">☐</span> Fatigue</div>
+            <div class="list-item"><span class="checkbox">☐</span> Poor sleep</div>
+            <div class="list-item"><span class="checkbox">☐</span> Brain fog</div>
+            <div class="list-item"><span class="checkbox">☐</span> Weight changes</div>
+            <div class="list-item"><span class="checkbox">☐</span> Mood changes</div>
+            <div class="list-item"><span class="checkbox">☐</span> Digestive issues</div>
+            <div class="list-item"><span class="checkbox">☐</span> Hair loss</div>
+            <div class="list-item"><span class="checkbox">☐</span> Other: ____________________________</div>
+
+            <div class="section-title">Questions I Want To Ask</div>
+            <p>1. ________________________________________________</p>
+            <p>2. ________________________________________________</p>
+            <p>3. ________________________________________________</p>
+            <p>4. ________________________________________________</p>
+
+            <div class="section-title">Notes During Appointment</div>
+            <p>___________________________________________________</p>
+            <p>___________________________________________________</p>
+            <p>___________________________________________________</p>
+            <p>___________________________________________________</p>
+        </div>
+    </div>
+
+    <!-- BONUS #4: Quick Reference Sheet -->
+    <div class="page">
+        <div class="chapter-title">🎁 BONUS #4</div>
+        <div class="chapter-subtitle">The 23 Warning Signs Quick Reference Sheet</div>
+
+        <div class="content-text">
+            <div class="section-title">Digestion</div>
+            <div class="list-item"><span class="bullet">✓</span> Bloating</div>
+            <div class="list-item"><span class="bullet">✓</span> Heartburn</div>
+            <div class="list-item"><span class="bullet">✓</span> Bowel changes</div>
+            <div class="list-item"><span class="bullet">✓</span> Food cravings</div>
+            <div class="list-item"><span class="bullet">✓</span> Morning nausea</div>
+
+            <div class="section-title">Skin & Hair</div>
+            <div class="list-item"><span class="bullet">✓</span> Hair loss</div>
+            <div class="list-item"><span class="bullet">✓</span> Dry skin</div>
+            <div class="list-item"><span class="bullet">✓</span> Brittle nails</div>
+            <div class="list-item"><span class="bullet">✓</span> Thinning eyebrows</div>
+            <div class="list-item"><span class="bullet">✓</span> Skin changes</div>
+
+            <div class="section-title">Energy & Sleep</div>
+            <div class="list-item"><span class="bullet">✓</span> Waking up tired</div>
+            <div class="list-item"><span class="bullet">✓</span> Afternoon crashes</div>
+            <div class="list-item"><span class="bullet">✓</span> Night waking</div>
+            <div class="list-item"><span class="bullet">✓</span> Caffeine dependence</div>
+            <div class="list-item"><span class="bullet">✓</span> Post-meal fatigue</div>
+
+            <div class="section-title">Hormones</div>
+            <div class="list-item"><span class="bullet">✓</span> Weight gain</div>
+            <div class="list-item"><span class="bullet">✓</span> PMS issues</div>
+            <div class="list-item"><span class="bullet">✓</span> Mood swings</div>
+            <div class="list-item"><span class="bullet">✓</span> Cold hands & feet</div>
+
+            <div class="section-title">Often Ignored</div>
+            <div class="list-item"><span class="bullet">✓</span> Snoring</div>
+            <div class="list-item"><span class="bullet">✓</span> Nighttime urination</div>
+            <div class="list-item"><span class="bullet">✓</span> Shortness of breath</div>
+            <div class="list-item"><span class="bullet">✓</span> Brain fog</div>
+
+            <div class="key-takeaway" style="margin-top: 40px;">
+                <strong>Remember</strong><br><br>
+                One symptom is usually not the whole story. Patterns matter. Track symptoms, notice changes, and talk with your healthcare provider when needed.<br><br>
+                Your body often whispers before it screams.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
